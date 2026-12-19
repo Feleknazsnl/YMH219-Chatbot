@@ -94,3 +94,4 @@ public sealed class ChatServisi : IDisposable
 
     public void Dispose() => _httpClient.Dispose();
 }
+
